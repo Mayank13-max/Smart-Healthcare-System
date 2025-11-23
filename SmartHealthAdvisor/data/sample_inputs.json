@@ -1,0 +1,32 @@
+[
+  {
+    "symptoms": ["fever", "cough", "fatigue"]
+  },
+  {
+    "symptoms": ["high fever", "rash", "joint pain", "vomiting"]
+  },
+  {
+    "symptoms": ["vomiting", "diarrhea", "stomach cramps", "dehydration"]
+  },
+  {
+    "symptoms": ["sore throat", "fever", "swollen glands"]
+  },
+  {
+    "symptoms": ["itching", "sneezing", "runny nose", "eye redness"]
+  },
+  {
+    "symptoms": ["chest pain", "breathlessness", "wheezing"]
+  },
+  {
+    "symptoms": ["frequent urination", "increased thirst", "weight loss"]
+  },
+  {
+    "symptoms": ["yellow skin", "yellow eyes", "dark urine"]
+  },
+  {
+    "symptoms": ["headache", "light sensitivity", "nausea"]
+  },
+  {
+    "symptoms": ["back pain", "fever", "frequent urination"]
+  }
+]

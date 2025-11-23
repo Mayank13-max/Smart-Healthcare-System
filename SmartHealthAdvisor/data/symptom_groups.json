@@ -1,0 +1,40 @@
+{
+  "Fever Related": [
+    "fever", "high fever", "mild fever", "chills", "night sweats", "sweating"
+  ],
+  "Respiratory": [
+    "cough", "dry cough", "wet cough", "cold", "runny nose", "sore throat",
+    "sneezing", "breathlessness", "wheezing", "chest tightness"
+  ],
+  "Pain Related": [
+    "body pain", "joint pain", "muscle pain", "back pain", "abdominal pain",
+    "headache", "stomach cramps", "chest pain", "facial pain"
+  ],
+  "Gastrointestinal": [
+    "vomiting", "diarrhea", "nausea", "bloating", "loss of appetite",
+    "constipation", "acid reflux", "heartburn"
+  ],
+  "Skin Related": [
+    "rash", "itching", "skin sensitivity", "yellow skin", "yellow eyes"
+  ],
+  "Neurological": [
+    "dizziness", "confusion", "memory issues", "light sensitivity",
+    "insomnia", "restlessness"
+  ],
+  "Urinary/Kidney": [
+    "frequent urination", "burning sensation", "dark urine", "back pain",
+    "swelling in legs", "swelling in feet"
+  ],
+  "Cardiac Related": [
+    "rapid heartbeat", "palpitations", "high blood pressure",
+    "low blood pressure", "chest pain"
+  ],
+  "Metabolic": [
+    "weight gain", "weight loss", "increased thirst", "dry mouth",
+    "hair loss"
+  ],
+  "General Symptoms": [
+    "fatigue", "weakness", "swollen glands", "cold hands", "cold feet",
+    "ear ringing", "ear pain", "loss of taste", "loss of smell"
+  ]
+}

@@ -1,0 +1,18 @@
+[
+  "fever", "high fever", "mild fever", "cold", "cough", "dry cough", "wet cough",
+  "sore throat", "runny nose", "sneezing", "chills", "body pain", "headache",
+  "fatigue", "weakness", "joint pain", "muscle pain", "vomiting", "nausea",
+  "diarrhea", "loss of appetite", "loss of taste", "loss of smell", "rash",
+  "itching", "eye redness", "chest pain", "breathlessness", "rapid heartbeat",
+  "dizziness", "abdominal pain", "bloating", "night sweats", "sweating",
+  "back pain", "ear pain", "stomach cramps", "dehydration", "insomnia",
+  "throat dryness", "weight loss", "weight gain", "swollen glands",
+  "skin sensitivity", "burning sensation", "constipation", "blurred vision",
+  "frequent urination", "increased thirst", "dry mouth", "coughing blood",
+  "yellow skin", "yellow eyes", "dark urine", "loss of voice", "nose bleeding",
+  "wheezing", "chest tightness", "anxiety", "panic", "cold hands",
+  "cold feet", "hair loss", "light sensitivity", "ear ringing",
+  "numbness", "tingling", "swelling in legs", "swelling in feet",
+  "palpitations", "low blood pressure", "high blood pressure",
+  "acid reflux", "heartburn", "confusion", "memory issues", "restlessness"
+]
